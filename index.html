@@ -3,136 +3,201 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wedding budget planner spreadsheet</title>
-<meta name="claude:search" content="Website landing page for GridWise Designs, a wedding budget planner spreadsheet for Google Sheets and Excel sold on Etsy. Shows the planner on a laptop illustration, its features, budget versions, color themes, an FAQ and links to three wedding planning blog articles. Deep green and burgundy wedding website style.">
-<meta name="description" content="Plan your wedding budget, guest list and seating chart in one spreadsheet. Wedding planner template for Google Sheets and Excel, with 24 tabs and an instant download from our Etsy shop.">
+<title>Simple Wedding Budget – Wedding Planner Spreadsheet for Google Sheets & Excel</title>
+<meta name="claude:search" content="Website for Simple Wedding Budget, a wedding planner and budget spreadsheet for Google Sheets and Excel. Shows real screenshots of the planner, what it does, its 24 tabs, five wedding styles, pricing per budget with a choice between America and Europe, how it works, guides and an FAQ. Burgundy, blush and sage wedding stationery style.">
+<meta name="description" content="A complete wedding planner spreadsheet for Google Sheets and Excel. Your budget is already split over every wedding cost, with guest list, RSVPs, seating, vendors and a day-of binder in 24 tabs. Instant download.">
 <link rel="canonical" href="https://simpleweddingbudget.com/">
-<meta property="og:title" content="Wedding Budget Planner Spreadsheet for Google Sheets & Excel">
-<meta property="og:description" content="Budget, guest list, seating chart and checklist in one wedding planner spreadsheet. Instant download on Etsy.">
+<meta property="og:title" content="Simple Wedding Budget – the wedding planner spreadsheet that's already filled in">
+<meta property="og:description" content="Budget, guests, vendors and your day-of binder in one beautiful Google Sheets & Excel planner.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://simpleweddingbudget.com/img/start.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236e0f2f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='20' fill='white' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"GridWise Designs","url":"https://www.etsy.com/shop/GridWiseDesigns","sameAs":["https://www.etsy.com/shop/GridWiseDesigns"]}
+{"@context":"https://schema.org","@type":"Product","name":"The Wedding Plan – wedding planner spreadsheet","brand":{"@type":"Brand","name":"GridWise Designs"},"description":"Wedding planner and budget spreadsheet for Google Sheets and Excel with 24 tabs: budget, wedding styles, guest cost, funding, vendors, venue compare, payments, guest list, RSVPs, seating, table plan, timeline and day-of binder.","image":"https://simpleweddingbudget.com/img/start.jpg"}
 </script>
 </head>
 <body>
 <nav>
-  <a class="logo" href="index.html"><i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i>GridWise Designs</a>
-  <a href="#features">What's inside</a>
-  <a href="#blog">Wedding planning guides</a>
+  <a class="logo" href="./">Simple Wedding Budget<small>by GridWise Designs</small></a>
+  <a href="#inside">What's inside</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#guides">Guides</a>
   <a href="#faq">FAQ</a>
-  <a class="shop" href="https://www.etsy.com/shop/GridWiseDesigns">Shop on Etsy</a>
+  <a class="shop" href="#pricing">Get the planner</a>
 </nav>
 
 <header class="hero band">
   <div class="wrap">
     <div>
-      <h1>Your whole wedding budget in one spreadsheet</h1>
-      <p>A wedding planner template for Google Sheets and Excel. Track every dollar, your guest list, RSVPs and seating chart in one place, so you always know what's paid, what's due and what's left.</p>
+      <p class="kicker">Wedding planner for Google Sheets &amp; Excel</p>
+      <h1>Plan beautifully, spend wisely</h1>
+      <div class="rule"><i></i></div>
+      <p class="lead">Not a blank template. Your wedding budget is already split over every cost, from the venue to the tips you'd forget. Add your guests, vendors and quotes, and the plan keeps itself up to date.</p>
       <div class="row">
-        <a class="btn" href="https://www.etsy.com/shop/GridWiseDesigns">Get the planner on Etsy</a>
-        <a class="btn alt" href="blog/how-to-make-a-wedding-budget.html">Read the budget guide</a>
+        <a class="btn" href="#pricing">Choose your plan</a>
+        <a class="btn alt" href="#inside">See inside</a>
       </div>
+      <ul class="trust"><li>Instant download</li><li>Google Sheets &amp; Excel</li><li>24 ready-made tabs</li></ul>
     </div>
-    <div>
-      <div class="laptop" role="img" aria-label="Illustration of the wedding budget planner open on a laptop, showing budget categories with spent and remaining amounts">
-        <div class="screen">
-          <div class="sheet">
-            <div class="bar"><i></i><i></i><i></i><span>Wedding Budget Planner</span></div>
-            <div class="head"><span>Category</span><span>Budget</span><span>Spent</span><span>Used</span></div>
-            <div id="rows"></div>
-            <div class="tot" id="tot"><span>Total</span><span>$20,000</span><span>$13,180</span><span>66%</span></div>
-            <div class="tabs"><span>Budget</span><span>Guest list</span><span>Seating chart</span><span>Vendors</span><span>Checklist</span><span>Payments</span></div>
-          </div>
-        </div>
+    <div class="device">
+      <div class="laptop">
+        <div class="screen"><img src="img/start.jpg" width="1154" height="650" alt="Start page of The Wedding Plan spreadsheet with tabs for plan, money, guests and the big day"></div>
         <div class="base"></div>
       </div>
-      <p class="mocknote">Illustration with sample numbers</p>
+      <img class="float" src="img/dashboard.jpg" width="968" height="448" alt="Wedding dashboard with countdown, next tasks, vendor status and RSVP progress" loading="lazy">
     </div>
   </div>
 </header>
 
-<section class="band" id="features">
+<section class="band" id="inside">
   <div class="wrap">
-    <h2>Everything you need to plan, in 24 tabs</h2>
-    <div class="feat">
-      <div><h3>Budget tracker</h3><p>Set a budget per category and see estimated, spent and remaining amounts update by themselves.</p></div>
-      <div><h3>Guest list and RSVPs</h3><p>Keep names, addresses, RSVPs and meal choices together in one list.</p></div>
-      <div><h3>Seating chart</h3><p>Assign guests to tables and keep your seating plan next to your guest list.</p></div>
-      <div><h3>Planning checklist</h3><p>A to-do list for the months before your wedding day, included as a bonus.</p></div>
-      <div><h3>Google Sheets and Excel</h3><p>Works in free Google Sheets and in Microsoft Excel. Share it with your partner and plan together.</p></div>
-      <div><h3>Instant download</h3><p>A digital file, so nothing is shipped. You get access right after checkout, plus a filled-in demo to learn from.</p></div>
+    <div class="center">
+      <p class="kicker">What this plan does for you</p>
+      <h2>Everything a wedding planner would track, in one file</h2>
+      <div class="rule"><i></i></div>
     </div>
+    <div class="benefits" id="benefits"></div>
   </div>
 </section>
 
-<section class="band sage">
+<section class="band blush">
   <div class="wrap">
-    <h2>Pick the version that fits your budget</h2>
-    <p>Each version comes set up for a different total wedding budget. Not sure which one you need? Our <a href="blog/how-to-make-a-wedding-budget.html">budget guide</a> shows how each total splits across vendors.</p>
-    <div class="versions">
-      <a href="https://www.etsy.com/shop/GridWiseDesigns"><strong>$15K</strong><span>For smaller weddings and courthouse plus party celebrations</span></a>
-      <a href="https://www.etsy.com/shop/GridWiseDesigns"><strong>$20K</strong><span>For a mid-size wedding with a full reception</span></a>
-      <a href="https://www.etsy.com/shop/GridWiseDesigns"><strong>$25K</strong><span>For larger guest lists and more vendors</span></a>
+    <h2>Take a look inside</h2>
+    <p class="lead">Screenshots from the filled-in demo that comes with every planner.</p>
+    <div class="gal" id="gal">
+      <figure><img src="img/budget.jpg" width="1092" height="778" alt="Budget tab with total budget, projected total, paid so far and every wedding cost line" loading="lazy"><figcaption><b>Budget.</b> Planned, quoted, actual and projected for every line, with what's paid and what's still to pay.</figcaption></figure>
+      <figure><img src="img/styles.jpg" width="968" height="800" alt="Wedding Styles tab comparing how Classic, Gourmet, Timeless, Soirée and Atelier split the budget" loading="lazy"><figcaption><b>Wedding styles.</b> Pick a style and your whole budget is re-split to match what matters to you.</figcaption></figure>
+      <figure><img src="img/dashboard.jpg" width="968" height="448" alt="Dashboard with countdown, next five tasks, vendor status and guest progress" loading="lazy"><figcaption><b>Dashboard.</b> Countdown, your next five tasks, booked vendors and RSVP progress at a glance.</figcaption></figure>
+      <figure><img src="img/benefits.jpg" width="903" height="335" alt="List of what the plan does for you on the Start Here tab" loading="lazy"><figcaption><b>Start here.</b> A clear start page that walks you through setup in six steps.</figcaption></figure>
     </div>
-    <div class="swatches">
-      <b>Three color themes:</b>
-      <span><i style="background:#7a1f35"></i>Burgundy</span>
-      <span><i style="background:#9caf88"></i>Sage</span>
-      <span><i style="background:linear-gradient(135deg,#111 50%,#fff 50%)"></i>Black and white</span>
-    </div>
+    <div class="galnav"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><button type="button" id="next" aria-label="Next screenshot">›</button></div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <h2>How it works</h2>
-    <div class="steps">
-      <div><h3>Buy on Etsy</h3><p>Checkout is handled by Etsy, so your payment is safe and protected.</p></div>
-      <div><h3>Open your copy</h3><p>Use the link in your download to copy the planner into Google Sheets, or open it in Excel.</p></div>
-      <div><h3>Fill in your numbers</h3><p>Enter your total budget and guests. The formulas do the math for you.</p></div>
+    <h2>24 tabs, grouped the way you plan</h2>
+    <div class="tabsgrid" id="tabs"></div>
+  </div>
+</section>
+
+<section class="band sagebg">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>Five wedding styles. One budget that fits yours.</h2>
+        <p class="lead">Every couple spends differently. Choose the style that sounds like you on the dashboard, and the planner moves money toward what you care about most.</p>
+      </div>
+      <div class="styles" id="styles"></div>
     </div>
   </div>
 </section>
 
-<section class="band sage" id="blog">
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker">Pick your region and budget</p>
+      <h2>Choose your wedding plan</h2>
+      <div class="rule"><i></i></div>
+      <div class="region" role="tablist" aria-label="Region">
+        <button type="button" role="tab" id="r-us" data-r="us">America ($)</button>
+        <button type="button" role="tab" id="r-eu" data-r="eu">Europe (€)</button>
+      </div>
+      <p class="lead" id="rnote"></p>
+    </div>
+    <div class="prices" id="prices"></div>
+    <div class="swatches"><b>Three color themes included:</b>
+      <span><i style="background:#6e0f2f"></i>Burgundy</span>
+      <span><i style="background:#9caf88"></i>Sage</span>
+      <span><i style="background:linear-gradient(135deg,#111 50%,#fff 50%)"></i>Black &amp; white</span>
+    </div>
+  </div>
+</section>
+
+<section class="band blush">
+  <div class="wrap">
+    <h2>Start in 6 easy steps</h2>
+    <div class="steps">
+      <div><h3>Dashboard</h3><p>Fill in your names, date, total budget, guest count and wedding style.</p></div>
+      <div><h3>Funding</h3><p>Add savings and family contributions and see what to save each month.</p></div>
+      <div><h3>Guest cost</h3><p>See what each guest costs, then settle your A-list and B-list.</p></div>
+      <div><h3>Budget</h3><p>Mark each line Must-have, Nice-to-have or Skip.</p></div>
+      <div><h3>Vendors</h3><p>Collect three quotes per vendor and enter the one you choose.</p></div>
+      <div><h3>Payments &amp; timeline</h3><p>Log every payment and tick off tasks as you go.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="guides">
   <div class="wrap">
     <h2>Free wedding planning guides</h2>
     <div class="posts">
-      <a href="blog/how-to-plan-a-wedding-in-12-months.html"><div class="cov"><b>12 months</b></div><div class="t"><h3>How to plan a wedding in 12 months</h3><p>A month-by-month wedding planning checklist, from setting a budget to the week of.</p></div></a>
-      <a href="blog/how-to-make-a-wedding-budget.html"><div class="cov w"><b>$15K–$25K</b></div><div class="t"><h3>How to make a wedding budget</h3><p>Sample budget breakdowns for $15,000, $20,000 and $25,000 weddings.</p></div></a>
-      <a href="blog/wedding-guest-list-and-seating-chart.html"><div class="cov p"><b>Table 1</b></div><div class="t"><h3>Wedding guest list and seating chart</h3><p>How to cut your guest list, track RSVPs and seat everyone without drama.</p></div></a>
+      <a href="blog/how-to-plan-a-wedding-in-12-months.html"><div class="cov"><b>12 months</b></div><div class="t"><h3>How to plan a wedding in 12 months</h3><p>A month-by-month checklist, from setting your budget to the final week.</p></div></a>
+      <a href="blog/how-to-make-a-wedding-budget.html"><div class="cov s"><b>$15K–$25K</b></div><div class="t"><h3>How to make a wedding budget</h3><p>Sample breakdowns for $15,000, $20,000 and $25,000 weddings, plus a calculator.</p></div></a>
+      <a href="blog/wedding-guest-list-and-seating-chart.html"><div class="cov b"><b>Table 1</b></div><div class="t"><h3>Guest list and seating chart</h3><p>How to cut your list, track RSVPs and seat everyone without drama.</p></div></a>
     </div>
   </div>
 </section>
 
-<section class="band" id="faq">
+<section class="band blush" id="faq">
   <div class="narrow">
     <h2>Questions couples ask</h2>
-    <details><summary>Does it work in Google Sheets and Excel?</summary><p>Yes. It works in Google Sheets (free with a Google account) and in Microsoft Excel. It is not made for Apple Numbers.</p></details>
-    <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download. You get your file on Etsy right after you pay.</p></details>
-    <details><summary>Can my partner and I both edit it?</summary><p>In Google Sheets you can share your copy with your partner, planner or family, and everyone sees the same numbers.</p></details>
-    <details><summary>Which version should I buy?</summary><p>Pick the one closest to your total budget: $15K, $20K or $25K. Read our <a href="blog/how-to-make-a-wedding-budget.html">wedding budget guide</a> if you're still deciding on a number.</p></details>
-    <details><summary>Is there a printable checklist?</summary><p>Yes. A printable wedding checklist is included as a bonus and is also sold on its own in the shop.</p></details>
-    <p style="margin-top:28px"><a class="btn" href="https://www.etsy.com/shop/GridWiseDesigns">Visit GridWise Designs on Etsy</a></p>
+    <details><summary>Does it work in Google Sheets and Excel?</summary><p>Yes. It works in Google Sheets, free with a Google account, and in Microsoft Excel. It is not made for Apple Numbers.</p></details>
+    <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download. You get access right after you pay, together with a filled-in demo you can learn from.</p></details>
+    <details><summary>Can my partner and I both edit it?</summary><p>Yes. In Google Sheets you can share your copy with your partner, your planner or family, and everyone sees the same numbers.</p></details>
+    <details><summary>Which version should I buy?</summary><p>Pick the one closest to your total budget. Each version comes with the budget already split over every cost, and you can change the total and the split yourself. Our <a href="blog/how-to-make-a-wedding-budget.html">wedding budget guide</a> helps if you're still deciding.</p></details>
+    <details><summary>What's the difference between America and Europe?</summary><p>The American plans use dollars and typical US wedding costs. The European plans use euros and European prices. They are available in Dutch now, and English versions are coming soon.</p></details>
   </div>
 </section>
 
 <footer class="band">
   <div class="wrap">
-    <div><b>GridWise Designs</b><br>Smart templates made for efficiency and simplicity.</div>
+    <div><b>Simple Wedding Budget</b><br>Smart wedding templates by GridWise Designs.</div>
     <div><a href="blog/how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a><br><a href="blog/how-to-make-a-wedding-budget.html">Wedding budget guide</a><br><a href="blog/wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></div>
-    <div><a href="https://www.etsy.com/shop/GridWiseDesigns">Shop on Etsy</a></div>
+    <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a></div>
   </div>
 </footer>
+
+<script src="products.js"></script>
 <script>
 {
-  const rows=[["Venue",7000,6500],["Catering",4200,2100],["Photography",1800,1800],["Attire",1200,1380],["Flowers & decor",1500,600],["Music",1100,500],["Stationery",500,300],["Rings & other",2700,0]];
-  const f=n=>"$"+n.toLocaleString("en-US");
-  document.getElementById("rows").innerHTML=rows.map(([c,b,s])=>{const p=Math.round(s/b*100);return `<div class="r"><span>${c}</span><span>${f(b)}</span><span>${f(s)}</span><span><span class="meter"><b class="${p>100?'over':''}" style="width:${Math.min(p,100)}%"></b></span></span></div>`}).join("");
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const benefits=[["Not a blank template","Your budget is already divided over every wedding cost: venue, food, photos, outfits, flowers and the costs couples forget, like tips, vendor meals and permits."],["Fits your wedding","Pick a wedding style and your budget is re-split to match what matters most to you."],["Shows the real numbers","Enter quotes as they arrive, including tax and service charges, and see right away if you're over or under."],["Puts a price on every guest","See exactly what each guest costs, so you can decide on your guest list with real numbers."],["Tells you what to save","See who's paying what, and how much to put aside each month."],["Compares venues for real","See the all-in cost of every venue at your guest count: food, drinks, rentals, fees and tax."],["Builds your day-of binder","A print-ready binder fills itself: schedule, contacts, menu, seating plan and emergency kit."],["Protects you from surprises","An 18-point hidden-costs checklist and 29 money-saving moves with estimated savings."]];
+  document.getElementById("benefits").innerHTML=benefits.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
+  const tabs=[["Plan",["Dashboard","Quick View","Wedding Styles","Timeline","Vendors","Venue Compare","Vendor Questions"]],["Money",["Budget","Guest Cost","Funding","Save Money","Hidden Costs","Payments","Honeymoon Budget"]],["Guests",["Guest List","RSVP Replies","Seating & Meals","Table Plan","Gifts & Thank-yous"]],["The big day",["Wedding Party","Music & Playlist","Day-Of","Day-Of Binder"]]];
+  document.getElementById("tabs").innerHTML=tabs.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+  const styles=[["Classic","An even split across everything. The safe starting point."],["Gourmet","Food and wine first."],["Timeless","Photography and film first, with a videographer."],["Soirée","Music and celebration first: bigger bar, more DJ time."],["Atelier","Florals and design first: more flowers and styling."]];
+  document.getElementById("styles").innerHTML=styles.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
+
+  const P=window.PLANNERS||{};
+  const box=document.getElementById("prices"),note=document.getElementById("rnote");
+  const btn=(p)=>{
+    if(p.buy) return `<a class="btn gumroad-button" href="${esc(p.buy)}">Buy now${p.price?` – ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
+    if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` – ${esc(p.price)}`:""}</a>`;
+    return `<span class="btn alt" aria-disabled="true">Coming soon</span>`;
+  };
+  const show=r=>{
+    const reg=P[r]||{items:[]};
+    document.querySelectorAll(".region button").forEach(b=>{const on=b.dataset.r===r;b.setAttribute("aria-selected",on);b.classList.toggle("on",on)});
+    note.textContent=reg.note||"";
+    box.innerHTML=reg.items.map(p=>`<div class="price${p.popular?" pop":""}">${p.popular?'<span class="tag">Most chosen</span>':""}<h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${btn(p)}</div>`).join("");
+  };
+  const pick=()=>{const h=location.hash.slice(1);return h==="eu"||h==="us"?h:(Intl.DateTimeFormat().resolvedOptions().timeZone||"").startsWith("Europe")?"eu":"us"};
+  document.querySelectorAll(".region button").forEach(b=>b.addEventListener("click",()=>{show(b.dataset.r);history.replaceState(null,"","#"+b.dataset.r)}));
+  addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h==="eu"||h==="us")show(h)});
+  show(pick());
+  if(Object.values(P).some(g=>g.items.some(p=>p.buy&&/gumroad\.com/.test(p.buy)))){const s=document.createElement("script");s.src="https://gumroad.com/js/gumroad.js";document.body.appendChild(s)}
+
+  const gal=document.getElementById("gal");
+  const go=d=>gal.scrollBy({left:d*gal.clientWidth*.85});
+  document.getElementById("prev").addEventListener("click",()=>go(-1));
+  document.getElementById("next").addEventListener("click",()=>go(1));
+  gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
+  gal.tabIndex=0;
 }
 </script>
 </body>
