@@ -14,12 +14,11 @@ window.PLANNERS = {
     ]
   },
   eu: {
-    note: "Priced in euros, with European wedding costs. Available in Dutch now; English versions are coming soon.",
+    note: "Made for European weddings: euros, day and evening guests, and European prices. Comes in English, Dutch (Nederlands) and German (Deutsch). Launching soon. The Dutch Trouwplan is already available on Etsy.",
     items: [
-      { name: "Het €15K Trouwplan", desc: "Dutch version, for smaller weddings.", points: ["€15.000 already split over every cost", "All tabs + filled-in demo", "Google Sheets & Excel"], buy: "", etsy: ETSY, price: "" },
-      { name: "Het €20K Trouwplan", desc: "Dutch version, for a mid-size wedding.", points: ["€20.000 already split over every cost", "All tabs + filled-in demo", "Google Sheets & Excel"], buy: "", etsy: ETSY, price: "", popular: true },
-      { name: "Het €25K Trouwplan", desc: "Dutch version, for larger weddings.", points: ["€25.000 already split over every cost", "All tabs + filled-in demo", "Google Sheets & Excel"], buy: "", etsy: ETSY, price: "" },
-      { name: "The €20K Wedding Plan (English)", desc: "English version in euros for weddings anywhere in Europe.", points: ["Coming soon"], buy: "", etsy: "", price: "" }
+      { name: "The €10K Wedding Plan", desc: "For an intimate wedding or a small celebration.", points: ["€10,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "" },
+      { name: "The €15K Wedding Plan", desc: "For a mid-size wedding with dinner and party.", points: ["€15,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "", popular: true },
+      { name: "The €20K Wedding Plan", desc: "For larger weddings with more guests and vendors.", points: ["€20,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "" }
     ]
   }
 };
