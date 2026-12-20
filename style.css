@@ -177,3 +177,7 @@ footer b{font:italic 500 22px "Playfair Display",Georgia,serif;color:#fff}
 .region{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--blush);border:1px solid var(--line);margin-bottom:6px}
 .region button{min-height:44px;padding:8px 22px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:600 15px Montserrat,system-ui,sans-serif;cursor:pointer}
 .region button.on{background:var(--wine-solid);color:#fff}
+.langs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.langs:empty{display:none}
+.langs button{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Montserrat,system-ui,sans-serif;cursor:pointer}
+.langs button.on{border-color:var(--wine);color:var(--wine);font-weight:600}

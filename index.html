@@ -108,6 +108,7 @@
         <button type="button" role="tab" id="r-eu" data-r="eu">Europe (€)</button>
       </div>
       <p class="lead" id="rnote"></p>
+      <div class="langs" id="langs" aria-label="Language"></div>
     </div>
     <div class="prices" id="prices"></div>
     <div class="swatches"><b>Three color themes included:</b>
@@ -150,7 +151,7 @@
     <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download. You get access right after you pay, together with a filled-in demo you can learn from.</p></details>
     <details><summary>Can my partner and I both edit it?</summary><p>Yes. In Google Sheets you can share your copy with your partner, your planner or family, and everyone sees the same numbers.</p></details>
     <details><summary>Which version should I buy?</summary><p>Pick the one closest to your total budget. Each version comes with the budget already split over every cost, and you can change the total and the split yourself. Our <a href="blog/how-to-make-a-wedding-budget.html">wedding budget guide</a> helps if you're still deciding.</p></details>
-    <details><summary>What's the difference between America and Europe?</summary><p>The American plans use dollars and typical US wedding costs. The European plans use euros and European prices, and list day and evening guests separately. They come in English, Dutch, German, French and Spanish, and launch soon.</p></details>
+    <details><summary>What's the difference between America and Europe?</summary><p>The American plans use dollars and typical US wedding costs. The European plans use euros and European prices, and list day and evening guests separately. They come in English, Dutch, German, French and Spanish.</p></details>
   </div>
 </section>
 
@@ -176,17 +177,24 @@
   const P=window.PLANNERS||{};
   const box=document.getElementById("prices"),note=document.getElementById("rnote");
   const btn=(p)=>{
-    if(p.buy) return `<a class="btn gumroad-button" href="${esc(p.buy)}">Buy now${p.price?` – ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
-    if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` – ${esc(p.price)}`:""}</a>`;
+    if(p.buy) return `<a class="btn gumroad-button" href="${esc(p.buy)}">Buy now${p.price?` · ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
+    if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` · ${esc(p.price)}`:""}</a>`;
     return `<span class="btn alt" aria-disabled="true">Coming soon</span>`;
   };
+  const lb=document.getElementById("langs");
+  let lang=({nl:"nl",de:"de",fr:"fr",es:"es"})[(navigator.language||"en").slice(0,2)]||"en";
+  let cur="us";
   const show=r=>{
+    cur=r;
     const reg=P[r]||{items:[]};
     document.querySelectorAll(".region button").forEach(b=>{const on=b.dataset.r===r;b.setAttribute("aria-selected",on);b.classList.toggle("on",on)});
     note.textContent=reg.note||"";
-    box.innerHTML=reg.items.map(p=>`<div class="price${p.popular?" pop":""}">${p.popular?'<span class="tag">Most chosen</span>':""}<h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${btn(p)}</div>`).join("");
+    lb.innerHTML=reg.langs?Object.entries(reg.langs).map(([k,v])=>`<button type="button" data-l="${k}" class="${k===lang?"on":""}" aria-pressed="${k===lang}">${esc(v)}</button>`).join(""):"";
+    const items=reg.langs?reg.items.filter(p=>p.lang===lang):reg.items;
+    box.innerHTML=items.map(p=>`<div class="price${p.popular?" pop":""}">${p.popular?'<span class="tag">Our pick</span>':""}<h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${btn(p)}</div>`).join("");
   };
   const pick=()=>{const h=location.hash.slice(1);return h==="eu"||h==="us"?h:(Intl.DateTimeFormat().resolvedOptions().timeZone||"").startsWith("Europe")?"eu":"us"};
+  lb.addEventListener("click",e=>{const b=e.target.closest("button[data-l]");if(b){lang=b.dataset.l;show(cur)}});
   document.querySelectorAll(".region button").forEach(b=>b.addEventListener("click",()=>{show(b.dataset.r);history.replaceState(null,"","#"+b.dataset.r)}));
   addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h==="eu"||h==="us")show(h)});
   show(pick());
