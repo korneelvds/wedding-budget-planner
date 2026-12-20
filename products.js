@@ -14,11 +14,11 @@ window.PLANNERS = {
     ]
   },
   eu: {
-    note: "Made for European weddings: euros, day and evening guests, and European prices. Comes in English, Dutch (Nederlands) and German (Deutsch). Launching soon. The Dutch Trouwplan is already available on Etsy.",
+    note: "Made for European weddings: euros, day and evening guests, and European prices. Comes in English, Dutch, German, French and Spanish. Launching soon. The Dutch Trouwplan is already available on Etsy.",
     items: [
-      { name: "The €10K Wedding Plan", desc: "For an intimate wedding or a small celebration.", points: ["€10,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "" },
-      { name: "The €15K Wedding Plan", desc: "For a mid-size wedding with dinner and party.", points: ["€15,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "", popular: true },
-      { name: "The €20K Wedding Plan", desc: "For larger weddings with more guests and vendors.", points: ["€20,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch or German", "Google Sheets & Excel"], buy: "", etsy: "", price: "" }
+      { name: "The €10K Wedding Plan", desc: "For an intimate wedding or a small celebration.", points: ["€10,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch, German, French or Spanish", "Google Sheets & Excel"], buy: "", etsy: "", price: "" },
+      { name: "The €15K Wedding Plan", desc: "For a mid-size wedding with dinner and party.", points: ["€15,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch, German, French or Spanish", "Google Sheets & Excel"], buy: "", etsy: "", price: "", popular: true },
+      { name: "The €20K Wedding Plan", desc: "For larger weddings with more guests and vendors.", points: ["€20,000 already split over every cost", "9 tabs incl. day & evening guest list", "English, Dutch, German, French or Spanish", "Google Sheets & Excel"], buy: "", etsy: "", price: "" }
     ]
   }
 };
