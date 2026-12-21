@@ -86,13 +86,50 @@
   </figure>
 </article>
 </main>
+<section class="band signup" id="checklist" hidden>
+  <div class="wrap">
+    <div class="sgrid">
+      <img src="../img/checklist-cover.jpg" width="600" height="849" alt="Cover of the free 12-month wedding checklist" loading="lazy">
+      <div>
+        <p class="kicker">Free printable</p>
+        <h2>Get the 12-month wedding checklist</h2>
+        <p class="lead">Every task in the right order, from setting your budget to the final week, plus an emergency kit list. Four pages, ready to print. We'll email it to you.</p>
+        <form class="sform" novalidate>
+          <label for="semailb">Your email</label>
+          <div class="srow"><input id="semailb" type="email" name="fields[email]" autocomplete="email" required placeholder="you@example.com"><button class="btn" type="submit">Send me the checklist</button></div>
+          <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+          <p class="small">You'll get an email to confirm first. After that, we send the checklist and an occasional planning tip. Unsubscribe in one click. See our <a href="../privacy.html">privacy policy</a>.</p>
+          <p class="sdone" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
 <footer class="band">
   <div class="wrap">
     <div><b>Simple Wedding Budget</b><br>Smart wedding templates by GridWise Designs.</div>
     <div><a href="how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a><br><a href="how-to-make-a-wedding-budget.html">Wedding budget guide</a><br><a href="wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></div>
     <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a><br><a href="https://www.pinterest.com/korneelenrachellegridwise/">Pinterest</a><br>Questions? <a href="https://www.etsy.com/shop/GridWiseDesigns">Message us on Etsy</a></div>
   </div>
-  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy.</p>
+  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy. <a href="../privacy.html">Privacy</a></p>
 </footer>
+<script src="../products.js"></script>
+<script>
+{
+  const S=window.SIGNUP||{},sec=document.getElementById("checklist");
+  if(S.action&&sec){
+    sec.hidden=false;
+    sec.querySelector("form").addEventListener("submit",async e=>{
+      e.preventDefault();const f=e.target,out=f.querySelector(".sdone"),em=f.querySelector("input[type=email]");
+      if(!em.checkValidity()){out.textContent="Please enter a valid email address.";em.focus();return}
+      f.querySelector("button").disabled=true;out.textContent="Sending…";
+      try{const r=await fetch(S.action,{method:"POST",body:new FormData(f)});const j=await r.json().catch(()=>({}));
+        if(!r.ok||j.success===false)throw 0;
+        out.textContent="Almost there! Check your inbox and click the confirmation link. Your checklist follows right after.";f.querySelector(".srow").hidden=true}
+      catch{out.textContent="Something went wrong. Please try again in a minute.";f.querySelector("button").disabled=false}
+    });
+  }
+}
+</script>
 </body>
 </html>

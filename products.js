@@ -44,3 +44,9 @@ window.PLANNERS = {
     ]
   }
 };
+
+// Free checklist sign-up (MailerLite).
+// action: the form URL from MailerLite, like
+//   https://assets.mailerlite.com/jsonp/ACCOUNT_ID/forms/FORM_ID/subscribe
+// Leave empty to hide the sign-up block.
+window.SIGNUP = { action: "" };

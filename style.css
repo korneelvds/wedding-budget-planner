@@ -244,3 +244,16 @@ footer .copy{margin-top:22px;font-size:13px;opacity:.85}
   .sticky:not([hidden]){display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:10;justify-content:center;align-items:center;min-height:52px;border-radius:999px;background:var(--wine-solid);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 10px 30px rgba(60,10,30,.35)}
   .galcta{margin-left:0}
 }
+
+/* free checklist sign-up */
+.signup{background:var(--sage-soft)}
+.sgrid{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:clamp(24px,5vw,60px);align-items:center}
+.sgrid img{border-radius:10px;box-shadow:0 18px 40px rgba(60,10,30,.18);max-width:300px;transform:rotate(-2deg)}
+.sform label{display:block;font-weight:600;margin:18px 0 6px}
+.srow{display:flex;gap:10px;flex-wrap:wrap}
+.srow input{flex:1 1 240px;min-height:50px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Montserrat,system-ui,sans-serif}
+.sform .small{margin-top:12px;max-width:40em}
+.sdone{font-weight:600;color:var(--ink);margin:8px 0 0}
+.sdone:empty{display:none}
+@media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr)}.sgrid img{max-width:200px;margin:0 auto}}
+.sform .btn{font:600 16px Montserrat,system-ui,sans-serif;cursor:pointer}
