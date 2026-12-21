@@ -181,3 +181,11 @@ footer b{font:italic 500 22px "Playfair Display",Georgia,serif;color:#fff}
 .langs:empty{display:none}
 .langs button{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Montserrat,system-ui,sans-serif;cursor:pointer}
 .langs button.on{border-color:var(--wine);color:var(--wine);font-weight:600}
+
+/* Pinterest images */
+.pinrow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+.pinrow img,.pinsave img{width:100%;height:auto;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.pinnote{margin-top:12px;text-align:center}
+.pinsave{max-width:320px;margin:36px auto 0;text-align:center}
+.pinsave figcaption{margin-top:10px;font-size:.95em}
+@media (max-width:760px){.pinrow{grid-template-columns:repeat(2,1fr)}}
