@@ -10,6 +10,10 @@
 <meta property="og:title" content="Simple Wedding Budget – the wedding planner spreadsheet that's already filled in">
 <meta property="og:description" content="Budget, guests, vendors and your day-of binder in one beautiful Google Sheets & Excel planner.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://simpleweddingbudget.com/">
+<meta property="og:site_name" content="Simple Wedding Budget">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6e0f2f">
 <meta property="og:image" content="https://simpleweddingbudget.com/img/start.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236e0f2f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='20' fill='white' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,11 +21,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"The Wedding Plan – wedding planner spreadsheet","brand":{"@type":"Brand","name":"GridWise Designs"},"description":"Wedding planner and budget spreadsheet for Google Sheets and Excel with 24 tabs: budget, wedding styles, guest cost, funding, vendors, venue compare, payments, guest list, RSVPs, seating, table plan, timeline and day-of binder.","image":"https://simpleweddingbudget.com/img/start.jpg"}
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://simpleweddingbudget.com/#org", "name": "GridWise Designs", "url": "https://simpleweddingbudget.com/", "sameAs": ["https://www.etsy.com/shop/GridWiseDesigns", "https://www.pinterest.com/korneelenrachellegridwise/"]}, {"@type": "WebSite", "@id": "https://simpleweddingbudget.com/#site", "name": "Simple Wedding Budget", "url": "https://simpleweddingbudget.com/", "publisher": {"@id": "https://simpleweddingbudget.com/#org"}}, {"@type": "Product", "name": "The Wedding Plan – wedding planner spreadsheet", "brand": {"@type": "Brand", "name": "GridWise Designs"}, "description": "Wedding planner and budget spreadsheet for Google Sheets and Excel with the budget already split over every cost, guest list, RSVPs, seating, vendors, payments, timeline and day-of plan. American (USD) and European (EUR) versions.", "image": ["https://simpleweddingbudget.com/img/start.jpg", "https://simpleweddingbudget.com/img/budget.jpg", "https://simpleweddingbudget.com/img/dashboard.jpg"], "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": "10.87", "highPrice": "14.87", "offerCount": 15, "availability": "https://schema.org/InStock", "url": "https://simpleweddingbudget.com/#eu"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it work in Google Sheets and Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It works in Google Sheets, free with a Google account, and in Microsoft Excel. It is not made for Apple Numbers."}}, {"@type": "Question", "name": "How do I get my planner after I buy?", "acceptedAnswer": {"@type": "Answer", "text": "Right after you pay, Etsy gives you a PDF to download (you'll also find it under Purchases in your Etsy account). Click the button for your favourite color, choose \"Make a copy\", and the planner is in your own Google Drive. Prefer Excel? Download your copy as an Excel file in one click."}}, {"@type": "Question", "name": "Will anything be mailed to me?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a digital download, so nothing is shipped. You can start planning a few minutes after you pay."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay once and the planner is yours to keep. There are no monthly fees, no app to install and no account with us."}}, {"@type": "Question", "name": "Can my partner and I both edit it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Google Sheets you can share your copy with your partner, your planner or family, and everyone sees the same numbers."}}, {"@type": "Question", "name": "Which version should I buy?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the one closest to your total budget. Each version comes with the budget already split over every cost, and you can change the total and the split yourself."}}, {"@type": "Question", "name": "Can I change the budget, amounts or categories?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type your own total and every line is recalculated. You can change any percentage or amount, rename lines and add your own notes."}}, {"@type": "Question", "name": "What's the difference between America and Europe?", "acceptedAnswer": {"@type": "Answer", "text": "The American plans use dollars and typical US wedding costs, and have all 24 tabs. The European plans use euros and European prices, list day and evening guests separately, and come in English, Dutch, German, French and Spanish with 9 focused tabs."}}, {"@type": "Question", "name": "Can I use it on my phone or tablet?", "acceptedAnswer": {"@type": "Answer", "text": "You can view and update it in the free Google Sheets app. For setting it up and bigger changes, a laptop or computer is easiest."}}, {"@type": "Question", "name": "What if something doesn't work?", "acceptedAnswer": {"@type": "Answer", "text": "Send us a message through Etsy. We reply within 24 hours and help until your planner works the way it should."}}]}]}
 </script>
 </head>
 <body>
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
   <a class="logo" href="./">Simple Wedding Budget<small>by GridWise Designs</small></a>
   <a href="#inside">What's inside</a>
   <a href="#pricing">Pricing</a>
@@ -30,6 +35,7 @@
   <a class="shop" href="#pricing">Get the planner</a>
 </nav>
 
+<main id="main">
 <header class="hero band">
   <div class="wrap">
     <div>
@@ -41,17 +47,27 @@
         <a class="btn" href="#pricing">Choose your plan</a>
         <a class="btn alt" href="#inside">See inside</a>
       </div>
-      <ul class="trust"><li>Instant download</li><li>Google Sheets &amp; Excel</li><li>24 ready-made tabs</li></ul>
+      <p class="from" id="from" hidden></p>
+      <ul class="trust"><li>Instant download</li><li>Google Sheets &amp; Excel</li><li>One-time payment</li></ul>
     </div>
     <div class="device">
       <div class="laptop">
-        <div class="screen"><img src="img/start.jpg" width="1154" height="650" alt="Start page of The Wedding Plan spreadsheet with tabs for plan, money, guests and the big day"></div>
+        <div class="screen"><img src="img/start.jpg" width="1154" height="650" fetchpriority="high" alt="Start page of The Wedding Plan spreadsheet with tabs for plan, money, guests and the big day"></div>
         <div class="base"></div>
       </div>
       <img class="float" src="img/dashboard.jpg" width="968" height="448" alt="Wedding dashboard with countdown, next tasks, vendor status and RSVP progress" loading="lazy">
     </div>
   </div>
 </header>
+
+<section class="assure" aria-label="Why buy with confidence">
+  <div class="wrap">
+    <div><b>Secure checkout on Etsy</b><span>Pay with card, PayPal or Apple Pay, covered by Etsy Purchase Protection.</span></div>
+    <div><b>Instant download</b><span>Nothing is shipped. Start planning a few minutes after you pay.</span></div>
+    <div><b>Pay once, keep it</b><span>No subscription, no app, no account with us.</span></div>
+    <div><b>Real help within 24 hours</b><span>Stuck? Message us on Etsy and the people who made it will help.</span></div>
+  </div>
+</section>
 
 <section class="band" id="inside">
   <div class="wrap">
@@ -61,6 +77,7 @@
       <div class="rule"><i></i></div>
     </div>
     <div class="benefits" id="benefits"></div>
+    <p class="small center note">Some features, like wedding styles, guest cost and funding, are in the American plan only. <a href="#compare">Compare the versions</a>.</p>
   </div>
 </section>
 
@@ -74,13 +91,14 @@
       <figure><img src="img/dashboard.jpg" width="968" height="448" alt="Dashboard with countdown, next five tasks, vendor status and guest progress" loading="lazy"><figcaption><b>Dashboard.</b> Countdown, your next five tasks, booked vendors and RSVP progress at a glance.</figcaption></figure>
       <figure><img src="img/benefits.jpg" width="903" height="335" alt="List of what the plan does for you on the Start Here tab" loading="lazy"><figcaption><b>Start here.</b> A clear start page that walks you through setup in six steps.</figcaption></figure>
     </div>
-    <div class="galnav"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><button type="button" id="next" aria-label="Next screenshot">›</button></div>
+    <div class="galnav"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><button type="button" id="next" aria-label="Next screenshot">›</button><a class="btn galcta" href="#pricing">Choose your plan</a></div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
     <h2>24 tabs, grouped the way you plan</h2>
+    <p class="lead">This is the full American plan. The European plan keeps the essentials in 9 tabs: Start, Dashboard, Budget, Payments, Vendors, Guest list, Seating chart, Checklist and Day schedule.</p>
     <div class="tabsgrid" id="tabs"></div>
   </div>
 </section>
@@ -97,15 +115,37 @@
   </div>
 </section>
 
+<section class="band">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker">Why not a free template or an app?</p>
+      <h2>Made for couples who want the numbers right</h2>
+      <div class="rule"><i></i></div>
+    </div>
+    <div class="tw"><table class="vs">
+      <thead><tr><th scope="col"></th><th scope="col">Free blank template</th><th scope="col">Wedding planning app</th><th scope="col" class="us">Simple Wedding Budget</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Budget already split over every cost</th><td>No, you start from empty</td><td>Sometimes</td><td class="us">Yes, for your budget size</td></tr>
+        <tr><th scope="row">Costs couples forget, like tips and fees</th><td>Rarely</td><td>Sometimes</td><td class="us">Included</td></tr>
+        <tr><th scope="row">Planned, quoted and paid side by side</th><td>You build it yourself</td><td>Often only one number</td><td class="us">Yes, with what's left to pay</td></tr>
+        <tr><th scope="row">Your data stays in your own file</th><td>Yes</td><td>No, it lives in their account</td><td class="us">Yes, in your Google Drive or Excel</td></tr>
+        <tr><th scope="row">Ads, upsells or subscription</th><td>None</td><td>Often</td><td class="us">None, you pay once</td></tr>
+        <tr><th scope="row">Share with your partner</th><td>Yes</td><td>Sometimes extra</td><td class="us">Yes, free in Google Sheets</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
 <section class="band" id="pricing">
   <div class="wrap">
+    <span id="us" class="anchor"></span><span id="eu" class="anchor"></span>
     <div class="center">
       <p class="kicker">Pick your region and budget</p>
       <h2>Choose your wedding plan</h2>
       <div class="rule"><i></i></div>
-      <div class="region" role="tablist" aria-label="Region">
-        <button type="button" role="tab" id="r-us" data-r="us">America ($)</button>
-        <button type="button" role="tab" id="r-eu" data-r="eu">Europe (€)</button>
+      <div class="region" role="group" aria-label="Region">
+        <button type="button" id="r-us" data-r="us">America ($)</button>
+        <button type="button" id="r-eu" data-r="eu">Europe (€)</button>
       </div>
       <p class="lead" id="rnote"></p>
       <div class="langs" id="langs" aria-label="Language"></div>
@@ -116,6 +156,32 @@
       <span><i style="background:#9caf88"></i>Sage</span>
       <span><i style="background:linear-gradient(135deg,#111 50%,#fff 50%)"></i>Black &amp; white</span>
     </div>
+    <p class="secure">🔒 Secure checkout on Etsy · Instant download · One-time payment</p>
+
+    <div class="get">
+      <h3>How you get your planner</h3>
+      <ol>
+        <li><b>Buy on Etsy.</b> Checkout is handled by Etsy, so your payment details never touch this site.</li>
+        <li><b>Download the PDF.</b> It's ready right away, and stays under Purchases in your Etsy account.</li>
+        <li><b>Click "Make a copy".</b> Your planner opens in your own Google Drive. Prefer Excel? Download it as an Excel file in one click.</li>
+      </ol>
+    </div>
+
+    <div class="tw" id="compare"><table class="vs">
+      <caption>Which version is right for you?</caption>
+      <thead><tr><th scope="col"></th><th scope="col">American plan</th><th scope="col">European plan</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Budgets</th><td>$15K, $20K, $25K</td><td>€10K, €15K, €20K</td></tr>
+        <tr><th scope="row">Prices and costs</th><td>Typical US wedding costs</td><td>European prices</td></tr>
+        <tr><th scope="row">Languages</th><td>English</td><td>English, Dutch, German, French, Spanish</td></tr>
+        <tr><th scope="row">Tabs</th><td>24</td><td>9 essentials</td></tr>
+        <tr><th scope="row">Budget, payments, vendors</th><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Guest list and seating chart</th><td>✓</td><td>✓ with day and evening guests</td></tr>
+        <tr><th scope="row">Checklist and day schedule</th><td>✓ plus a print-ready day-of binder</td><td>✓</td></tr>
+        <tr><th scope="row">Wedding styles, guest cost, funding, venue compare</th><td>✓</td><td>–</td></tr>
+        <tr><th scope="row">Three color themes</th><td>✓</td><td>✓</td></tr>
+      </tbody>
+    </table></div>
   </div>
 </section>
 
@@ -156,19 +222,46 @@
   <div class="narrow">
     <h2>Questions couples ask</h2>
     <details><summary>Does it work in Google Sheets and Excel?</summary><p>Yes. It works in Google Sheets, free with a Google account, and in Microsoft Excel. It is not made for Apple Numbers.</p></details>
-    <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download. You get access right after you pay, together with a filled-in demo you can learn from.</p></details>
+    <details><summary>How do I get my planner after I buy?</summary><p>Right after you pay, Etsy gives you a PDF to download (you'll also find it under Purchases in your Etsy account). Click the button for your favourite color, choose "Make a copy", and the planner is in your own Google Drive. Prefer Excel? Download your copy as an Excel file in one click.</p></details>
+    <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download, so nothing is shipped. You can start planning a few minutes after you pay.</p></details>
+    <details><summary>Is it a subscription?</summary><p>No. You pay once and the planner is yours to keep. There are no monthly fees, no app to install and no account with us.</p></details>
     <details><summary>Can my partner and I both edit it?</summary><p>Yes. In Google Sheets you can share your copy with your partner, your planner or family, and everyone sees the same numbers.</p></details>
     <details><summary>Which version should I buy?</summary><p>Pick the one closest to your total budget. Each version comes with the budget already split over every cost, and you can change the total and the split yourself. Our <a href="blog/how-to-make-a-wedding-budget.html">wedding budget guide</a> helps if you're still deciding.</p></details>
-    <details><summary>What's the difference between America and Europe?</summary><p>The American plans use dollars and typical US wedding costs. The European plans use euros and European prices, and list day and evening guests separately. They come in English, Dutch, German, French and Spanish.</p></details>
+    <details><summary>Can I change the budget, amounts or categories?</summary><p>Yes. Type your own total and every line is recalculated. You can change any percentage or amount, rename lines and add your own notes.</p></details>
+    <details><summary>What's the difference between America and Europe?</summary><p>The American plans use dollars and typical US wedding costs, and have all 24 tabs. The European plans use euros and European prices, list day and evening guests separately, and come in English, Dutch, German, French and Spanish with 9 focused tabs. See <a href="#compare">the comparison</a>.</p></details>
+    <details><summary>Can I use it on my phone or tablet?</summary><p>You can view and update it in the free Google Sheets app. For setting it up and bigger changes, a laptop or computer is easiest.</p></details>
+    <details><summary>What if something doesn't work?</summary><p>Send us a message through Etsy. We reply within 24 hours and help until your planner works the way it should.</p></details>
   </div>
 </section>
+
+<section class="band" id="about">
+  <div class="narrow center">
+    <p class="kicker">Who's behind it</p>
+    <h2>A small shop, not a big app</h2>
+    <div class="rule"><i></i></div>
+    <p class="lead">GridWise Designs is a small independent studio. We build every planner ourselves, test every formula, and keep improving them. When you send a question, you get an answer from the people who made the spreadsheet, not from a help desk.</p>
+    <p><a href="https://www.etsy.com/shop/GridWiseDesigns">Visit our Etsy shop</a> · <a href="https://www.pinterest.com/korneelenrachellegridwise/">Follow us on Pinterest</a></p>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="narrow center">
+    <h2>Plan the day you want, with a budget you trust</h2>
+    <p class="lead">Pick your budget, make a copy and start planning today.</p>
+    <a class="btn light" href="#pricing">Choose your plan</a>
+  </div>
+</section>
+</main>
+
+<a class="sticky" id="sticky" href="#pricing" hidden>Get the planner<span id="stickyfrom"></span></a>
 
 <footer class="band">
   <div class="wrap">
     <div><b>Simple Wedding Budget</b><br>Smart wedding templates by GridWise Designs.</div>
     <div><a href="blog/how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a><br><a href="blog/how-to-make-a-wedding-budget.html">Wedding budget guide</a><br><a href="blog/wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></div>
-    <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a></div>
+    <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a><br><a href="https://www.pinterest.com/korneelenrachellegridwise/">Pinterest</a><br>Questions? <a href="https://www.etsy.com/shop/GridWiseDesigns">Message us on Etsy</a></div>
   </div>
+  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy.</p>
 </footer>
 
 <script src="products.js"></script>
@@ -189,17 +282,20 @@
     if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` · ${esc(p.price)}`:""}</a>`;
     return `<span class="btn alt" aria-disabled="true">Coming soon</span>`;
   };
-  const lb=document.getElementById("langs");
+  const lb=document.getElementById("langs"),from=document.getElementById("from"),sf=document.getElementById("stickyfrom");
   let lang=({nl:"nl",de:"de",fr:"fr",es:"es"})[(navigator.language||"en").slice(0,2)]||"en";
   let cur="us";
   const show=r=>{
     cur=r;
     const reg=P[r]||{items:[]};
-    document.querySelectorAll(".region button").forEach(b=>{const on=b.dataset.r===r;b.setAttribute("aria-selected",on);b.classList.toggle("on",on)});
+    document.querySelectorAll(".region button").forEach(b=>{const on=b.dataset.r===r;b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
     note.textContent=reg.note||"";
     lb.innerHTML=reg.langs?Object.entries(reg.langs).map(([k,v])=>`<button type="button" data-l="${k}" class="${k===lang?"on":""}" aria-pressed="${k===lang}">${esc(v)}</button>`).join(""):"";
     const items=reg.langs?reg.items.filter(p=>p.lang===lang):reg.items;
-    box.innerHTML=items.map(p=>`<div class="price${p.popular?" pop":""}">${p.popular?'<span class="tag">Our pick</span>':""}<h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${btn(p)}</div>`).join("");
+    const low=items.map(p=>p.price).filter(Boolean)[0];
+    from.hidden=!low;from.textContent=low?`From ${low} · pay once, no subscription`:"";
+    sf.textContent=low?` · from ${low}`:"";
+    box.innerHTML=items.map(p=>`<div class="price${p.popular?" pop":""}">${p.popular?'<span class="tag">Most chosen size</span>':""}<h3>${esc(p.name)}</h3>${p.price?`<div class="amt">${esc(p.price)}<small> one-time</small></div>`:""}<p>${esc(p.desc)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${btn(p)}</div>`).join("");
   };
   const pick=()=>{const h=location.hash.slice(1);return h==="eu"||h==="us"?h:(Intl.DateTimeFormat().resolvedOptions().timeZone||"").startsWith("Europe")?"eu":"us"};
   lb.addEventListener("click",e=>{const b=e.target.closest("button[data-l]");if(b){lang=b.dataset.l;show(cur)}});
@@ -207,6 +303,13 @@
   addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h==="eu"||h==="us")show(h)});
   show(pick());
   if(Object.values(P).some(g=>g.items.some(p=>p.buy&&/gumroad\.com/.test(p.buy)))){const s=document.createElement("script");s.src="https://gumroad.com/js/gumroad.js";document.body.appendChild(s)}
+
+  const st=document.getElementById("sticky");
+  if("IntersectionObserver" in window){
+    const seen=new Set();
+    const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));st.hidden=seen.size>0});
+    [document.querySelector(".hero"),document.getElementById("pricing"),document.querySelector(".final"),document.querySelector("footer")].forEach(el=>io.observe(el));
+  }
 
   const gal=document.getElementById("gal");
   const go=d=>gal.scrollBy({left:d*gal.clientWidth*.85});
