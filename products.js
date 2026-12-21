@@ -1,5 +1,5 @@
 // Edit this file to change what is sold on the site.
-// buy:   your Gumroad (or other checkout) link. When set, the button becomes "Buy now" and Etsy becomes the backup link.
+// buy:   your Payhip product link (like https://payhip.com/b/AbC12). When set, the button becomes "Buy now", Etsy becomes the backup link and the site text switches to "Payhip or Etsy".
 // etsy:  link to the Etsy listing.
 // price: text shown on the button, for example "$14.99". Leave empty to hide.
 // Leave both buy and etsy empty to show "Coming soon".

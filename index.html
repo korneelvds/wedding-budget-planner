@@ -62,7 +62,7 @@
 
 <section class="assure" aria-label="Why buy with confidence">
   <div class="wrap">
-    <div><b>Secure checkout on Etsy</b><span>Pay with card, PayPal or Apple Pay, covered by Etsy Purchase Protection.</span></div>
+    <div data-own="&lt;b&gt;Secure checkout&lt;/b&gt;&lt;span&gt;Pay with card or PayPal through Payhip, or buy on Etsy if you prefer.&lt;/span&gt;"><b>Secure checkout on Etsy</b><span>Pay with card, PayPal or Apple Pay, covered by Etsy Purchase Protection.</span></div>
     <div><b>Instant download</b><span>Nothing is shipped. Start planning a few minutes after you pay.</span></div>
     <div><b>Pay once, keep it</b><span>No subscription, no app, no account with us.</span></div>
     <div><b>Real help within 48 hours</b><span>Stuck? Message us on Etsy and the people who made it will help.</span></div>
@@ -156,13 +156,13 @@
       <span><i style="background:#9caf88"></i>Sage</span>
       <span><i style="background:linear-gradient(135deg,#111 50%,#fff 50%)"></i>Black &amp; white</span>
     </div>
-    <p class="secure">🔒 Secure checkout on Etsy · Instant download · One-time payment</p>
+    <p class="secure" data-own="🔒 Secure checkout through Payhip or Etsy · Instant download · One-time payment">🔒 Secure checkout on Etsy · Instant download · One-time payment</p>
 
     <div class="get">
       <h3>How you get your planner</h3>
       <ol>
-        <li><b>Buy on Etsy.</b> Checkout is handled by Etsy, so your payment details never touch this site.</li>
-        <li><b>Download the PDF.</b> It's ready right away, and stays under Purchases in your Etsy account.</li>
+        <li data-own="&lt;b&gt;Buy here or on Etsy.&lt;/b&gt; Checkout is handled by Payhip or Etsy, so your payment details never touch this site."><b>Buy on Etsy.</b> Checkout is handled by Etsy, so your payment details never touch this site.</li>
+        <li data-own="&lt;b&gt;Download the PDF.&lt;/b&gt; You get it right away on screen and by email (or under Purchases on Etsy)."><b>Download the PDF.</b> It's ready right away, and stays under Purchases in your Etsy account.</li>
         <li><b>Click "Make a copy".</b> Your planner opens in your own Google Drive. Prefer Excel? Download it as an Excel file in one click.</li>
       </ol>
     </div>
@@ -242,7 +242,7 @@
   <div class="narrow">
     <h2>Questions couples ask</h2>
     <details><summary>Does it work in Google Sheets and Excel?</summary><p>Yes. It works in Google Sheets, free with a Google account, and in Microsoft Excel. It is not made for Apple Numbers.</p></details>
-    <details><summary>How do I get my planner after I buy?</summary><p>Right after you pay, Etsy gives you a PDF to download (you'll also find it under Purchases in your Etsy account). Click the button for your favourite color, choose "Make a copy", and the planner is in your own Google Drive. Prefer Excel? Download your copy as an Excel file in one click.</p></details>
+    <details><summary>How do I get my planner after I buy?</summary><p data-own="Right after you pay, you get a PDF to download, on screen and by email (or under Purchases in your Etsy account).">Right after you pay, Etsy gives you a PDF to download (you'll also find it under Purchases in your Etsy account). Click the button for your favourite color, choose "Make a copy", and the planner is in your own Google Drive. Prefer Excel? Download your copy as an Excel file in one click.</p></details>
     <details><summary>Will anything be mailed to me?</summary><p>No. This is a digital download, so nothing is shipped. You can start planning a few minutes after you pay.</p></details>
     <details><summary>Is it a subscription?</summary><p>No. You pay once and the planner is yours to keep. There are no monthly fees, no app to install and no account with us.</p></details>
     <details><summary>Can my partner and I both edit it?</summary><p>Yes. In Google Sheets you can share your copy with your partner, your planner or family, and everyone sees the same numbers.</p></details>
@@ -282,7 +282,7 @@
     <div><a href="blog/how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a><br><a href="blog/how-to-make-a-wedding-budget.html">Wedding budget guide</a><br><a href="blog/wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></div>
     <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a><br><a href="https://www.pinterest.com/korneelenrachellegridwise/">Pinterest</a><br>Questions? <a href="https://www.etsy.com/shop/GridWiseDesigns">Message us on Etsy</a></div>
   </div>
-  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy. <a href="privacy.html">Privacy</a></p>
+  <p class="wrap copy" data-own="© 2026 GridWise Designs. Payments and downloads are handled by Payhip and Etsy. &lt;a href=&quot;privacy.html&quot;&gt;Privacy&lt;/a&gt;">© 2026 GridWise Designs. Payments and downloads are handled by Etsy. <a href="privacy.html">Privacy</a></p>
 </footer>
 
 <script src="products.js"></script>
@@ -317,7 +317,7 @@
   const P=window.PLANNERS||{};
   const box=document.getElementById("prices"),note=document.getElementById("rnote");
   const btn=(p)=>{
-    if(p.buy) return `<a class="btn gumroad-button" href="${esc(p.buy)}">Buy now${p.price?` · ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
+    if(p.buy) return `<a class="btn${/gumroad\.com/.test(p.buy)?" gumroad-button":""}" href="${esc(p.buy)}">Buy now${p.price?` · ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
     if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` · ${esc(p.price)}`:""}</a>`;
     return `<span class="btn alt" aria-disabled="true">Coming soon</span>`;
   };
@@ -341,6 +341,7 @@
   document.querySelectorAll(".region button").forEach(b=>b.addEventListener("click",()=>{show(b.dataset.r);history.replaceState(null,"","#"+b.dataset.r)}));
   addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h==="eu"||h==="us")show(h)});
   show(pick());
+  if(Object.values(P).some(g=>g.items.some(p=>p.buy)))document.querySelectorAll("[data-own]").forEach(el=>el.innerHTML=el.dataset.own);
   if(Object.values(P).some(g=>g.items.some(p=>p.buy&&/gumroad\.com/.test(p.buy)))){const s=document.createElement("script");s.src="https://gumroad.com/js/gumroad.js";document.body.appendChild(s)}
 
   const st=document.getElementById("sticky");
