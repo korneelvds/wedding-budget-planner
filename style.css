@@ -189,3 +189,9 @@ footer b{font:italic 500 22px "Playfair Display",Georgia,serif;color:#fff}
 .pinsave{max-width:320px;margin:36px auto 0;text-align:center}
 .pinsave figcaption{margin-top:10px;font-size:.95em}
 @media (max-width:760px){.pinrow{grid-template-columns:repeat(2,1fr)}}
+
+/* Pinterest idea strip */
+.pin-strip{padding:36px 0 24px}
+.pin-strip .kicker{text-align:center}
+.pin-scroll{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x mandatory}
+.pin-scroll img{flex:0 0 170px;width:170px;height:auto;border-radius:10px;scroll-snap-align:start;box-shadow:0 4px 12px rgba(0,0,0,.08)}
