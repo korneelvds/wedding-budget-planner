@@ -25,14 +25,23 @@
 </head>
 <body class="art">
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main">
-  <a class="logo" href="../">Simple Wedding Budget<small>by GridWise Designs</small></a>
-  <a href="../#guides">Guides</a>
-  <a class="shop" href="../#pricing">Get the planner</a>
+<nav class="site" aria-label="Main">
+  <a class="logo" href="/">Simple Wedding Budget<small>by GridWise Designs</small></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks"><span aria-hidden="true"></span>Menu</button>
+  <div class="links" id="navlinks">
+    <a href="/#pricing">Planners</a>
+    <a href="/#inside">What's inside</a>
+    <a href="/#how">How it works</a>
+    <a href="/blog/how-to-plan-a-wedding-in-12-months.html">Free checklist</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#about">About us</a>
+    <a href="/#faq">FAQ</a>
+    <a class="shop" href="/#pricing">Shop planners</a>
+  </div>
 </nav>
 <header class="band">
   <div class="narrow">
-    <div class="crumb"><a href="../">Home</a> / <a href="../#guides">Guides</a></div>
+    <div class="crumb"><a href="../">Home</a> / <a href="/blog/">Guides</a></div>
     <h1>How to make a wedding budget</h1>
     <p>The average US wedding now costs about $34,200. You can plan a beautiful day for much less, if you decide where the money goes before you start booking. Here's how, with sample budgets for $15,000, $20,000 and $25,000.</p>
   </div>
@@ -106,12 +115,13 @@
 </article>
 </main>
 <footer class="band">
-  <div class="wrap">
-    <div><b>Simple Wedding Budget</b><br>Smart wedding templates by GridWise Designs.</div>
-    <div><a href="how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a><br><a href="how-to-make-a-wedding-budget.html">Wedding budget guide</a><br><a href="wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></div>
-    <div><a href="https://www.etsy.com/shop/GridWiseDesigns">GridWise Designs on Etsy</a><br><a href="https://www.pinterest.com/korneelenrachellegridwise/">Pinterest</a><br>Questions? <a href="https://www.etsy.com/shop/GridWiseDesigns">Message us on Etsy</a></div>
+  <div class="wrap fgrid">
+    <div class="fabout"><b>Simple Wedding Budget</b><p>Wedding planner spreadsheets for Google Sheets &amp; Excel, made by Korneel &amp; Rachelle of GridWise Designs.</p><p class="social"><a href="https://www.pinterest.com/korneelenrachellegridwise/">Pinterest</a> · <a href="https://www.etsy.com/shop/GridWiseDesigns">Etsy shop</a></p></div>
+    <div><h4>Shop</h4><ul><li><a href="/#us">American plans ($)</a></li><li><a href="/#eu">European plans (€)</a></li><li><a href="/#compare">Compare the plans</a></li><li><a href="https://www.etsy.com/shop/GridWiseDesigns">All planners on Etsy</a></li></ul></div>
+    <div><h4>Free guides</h4><ul><li><a href="/blog/">All guides</a></li><li><a href="/blog/how-to-plan-a-wedding-in-12-months.html">12-month wedding checklist</a></li><li><a href="/blog/how-to-make-a-wedding-budget.html">Wedding budget guide</a></li><li><a href="/blog/wedding-guest-list-and-seating-chart.html">Guest list and seating chart</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/#about">About us</a></li><li><a href="https://www.etsy.com/shop/GridWiseDesigns">Contact us</a></li><li><a href="/privacy.html">Privacy</a></li></ul></div>
   </div>
-  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy. <a href="../privacy.html">Privacy</a></p>
+  <p class="wrap copy">© 2026 GridWise Designs. Payments and downloads are handled by Etsy.</p>
 </footer>
 <script>
 {
@@ -126,5 +136,6 @@
   draw(+own.value||20000);
 }
 </script>
+<script src="/site.js" defer></script>
 </body>
 </html>
