@@ -1,12 +1,30 @@
 // Edit this file to change what is sold on the site.
-// buy:   your Gumroad (or other checkout) link. When set, the button becomes "Buy now" and Etsy becomes the backup link.
+// buy:   your Payhip product link (like https://payhip.com/b/AbC12). When set, the button becomes "Buy now", Etsy becomes the backup link and the site text switches to "Payhip or Etsy".
 // etsy:  link to the Etsy listing.
 // price: text shown on the button, for example "$14.99". Leave empty to hide.
 // Leave both buy and etsy empty to show "Coming soon".
 var L = function (id) { return "https://www.etsy.com/listing/" + id; };
 var US_POINTS = function (amt) { return [amt + " already split over every cost", "All 24 tabs + filled-in demo", "Google Sheets & Excel"]; };
+// Payhip links for the European plans, by language and budget.
+var BUY = {
+  en_10: "https://payhip.com/b/21iu5",
+  en_15: "https://payhip.com/b/w5OAe",
+  en_20: "https://payhip.com/b/2tE3e",
+  nl_10: "https://payhip.com/b/4mWUP",
+  nl_15: "https://payhip.com/b/uT1HX",
+  nl_20: "https://payhip.com/b/JTvLO",
+  de_10: "https://payhip.com/b/J8jzu",
+  de_15: "https://payhip.com/b/P0zIN",
+  de_20: "https://payhip.com/b/VuhH1",
+  fr_10: "https://payhip.com/b/hfFlB",
+  fr_15: "https://payhip.com/b/zGHAl",
+  fr_20: "https://payhip.com/b/fcD65",
+  es_10: "https://payhip.com/b/TSJ4K",
+  es_15: "https://payhip.com/b/E8XIr",
+  es_20: "https://payhip.com/b/SDF2W"
+};
 var EU = function (lang, k, amt, id, price, desc, points) {
-  return { lang: lang, name: desc.name, desc: desc.text, points: [amt + " " + points[0], points[1], points[2]], buy: "", etsy: L(id), price: price, popular: k === 15 };
+  return { lang: lang, name: desc.name, desc: desc.text, points: [amt + " " + points[0], points[1], points[2]], buy: BUY[lang + "_" + k] || "", etsy: L(id), price: price, popular: k === 15 };
 };
 var EN = { p: ["already split over every cost", "Day & evening guest list, seating, checklist", "Google Sheets & Excel"] };
 var NL = { p: ["al verdeeld over elke kost", "Dag- en avondgasten, tafelschikking, checklist", "Google Sheets & Excel"] };
@@ -44,3 +62,9 @@ window.PLANNERS = {
     ]
   }
 };
+
+// Free checklist sign-up (MailerLite).
+// action: the form URL from MailerLite, like
+//   https://assets.mailerlite.com/jsonp/ACCOUNT_ID/forms/FORM_ID/subscribe
+// Leave empty to hide the sign-up block.
+window.SIGNUP = { action: "" };
