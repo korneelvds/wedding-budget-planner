@@ -68,7 +68,7 @@
 
 <section class="assure" aria-label="Why buy with confidence">
   <div class="wrap">
-    <div data-own="&lt;b&gt;Secure checkout&lt;/b&gt;&lt;span&gt;Pay with card or PayPal through Payhip, or buy on Etsy if you prefer.&lt;/span&gt;"><b>Secure checkout on Etsy</b><span>Pay with card, PayPal or Apple Pay, covered by Etsy Purchase Protection.</span></div>
+    <div data-own="&lt;b&gt;Secure checkout&lt;/b&gt;&lt;span&gt;Pay right away with your credit or debit card (Visa, Mastercard). No account needed. Or buy on Etsy if you prefer.&lt;/span&gt;"><b>Secure checkout on Etsy</b><span>Pay with card, PayPal or Apple Pay, covered by Etsy Purchase Protection.</span></div>
     <div><b>Instant download</b><span>Nothing is shipped. Start planning a few minutes after you pay.</span></div>
     <div><b>Pay once, keep it</b><span>No subscription, no app, no account with us.</span></div>
     <div><b>Real help within 48 hours</b><span>Stuck? Message us on Etsy and the people who made it will help.</span></div>
@@ -162,7 +162,7 @@
       <span><i style="background:#9caf88"></i>Sage</span>
       <span><i style="background:linear-gradient(135deg,#111 50%,#fff 50%)"></i>Black &amp; white</span>
     </div>
-    <p class="secure" data-own="🔒 Secure checkout through Payhip or Etsy · Instant download · One-time payment">🔒 Secure checkout on Etsy · Instant download · One-time payment</p>
+    <p class="secure" data-own="🔒 Pay by card (Visa, Mastercard) · Instant download · One-time payment">🔒 Secure checkout on Etsy · Instant download · One-time payment</p>
 
     <div class="get">
       <h3>How you get your planner</h3>
@@ -325,7 +325,7 @@
   const P=window.PLANNERS||{};
   const box=document.getElementById("prices"),note=document.getElementById("rnote");
   const btn=(p)=>{
-    if(p.buy) return `<a class="btn${/gumroad\.com/.test(p.buy)?" gumroad-button":""}" href="${esc(p.buy)}">Buy now${p.price?` · ${esc(p.price)}`:""}</a>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
+    if(p.buy) return `<a class="btn${/gumroad\.com/.test(p.buy)?" gumroad-button":""}" href="${esc(p.buy)}">Buy now${p.price?` · ${esc(p.price)}`:""}</a><span class="paynote">💳 Pay by card: Visa or Mastercard</span>${p.etsy?`<a class="or" href="${esc(p.etsy)}">or buy on Etsy</a>`:""}`;
     if(p.etsy) return `<a class="btn" href="${esc(p.etsy)}">Buy on Etsy${p.price?` · ${esc(p.price)}`:""}</a>`;
     return `<span class="btn alt" aria-disabled="true">Coming soon</span>`;
   };

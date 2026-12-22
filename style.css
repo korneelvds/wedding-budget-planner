@@ -287,3 +287,5 @@ footer .copy{margin-top:22px;font-size:13px;opacity:.85}
 .sdone:empty{display:none}
 @media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr)}.sgrid img{max-width:200px;margin:0 auto}}
 .sform .btn{font:600 16px Montserrat,system-ui,sans-serif;cursor:pointer}
+
+.paynote{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:8px}
