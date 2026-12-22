@@ -36,8 +36,8 @@ window.PLANNERS = {
     note: "Priced for US weddings, with typical US wedding costs.",
     items: [
       { name: "The $15K Wedding Plan", desc: "For smaller weddings and courthouse-plus-party celebrations.", points: US_POINTS("$15,000"), buy: "", etsy: L(4636469615), price: "" },
-      { name: "The $20K Wedding Plan", desc: "For a mid-size wedding with a full reception.", points: US_POINTS("$20,000"), buy: "", etsy: L(4642037883), price: "", popular: true },
-      { name: "The $25K Wedding Plan", desc: "For larger guest lists and more vendors.", points: US_POINTS("$25,000"), buy: "", etsy: L(4642041841), price: "" }
+      { name: "The $20K Wedding Plan", desc: "For a mid-size wedding with a full reception.", points: US_POINTS("$20,000"), buy: "https://payhip.com/b/JtqYr", etsy: L(4642037883), price: "€14.87", popular: true },
+      { name: "The $25K Wedding Plan", desc: "For larger guest lists and more vendors.", points: US_POINTS("$25,000"), buy: "https://payhip.com/b/3x85I", etsy: L(4642041841), price: "€16.87" }
     ]
   },
   eu: {
