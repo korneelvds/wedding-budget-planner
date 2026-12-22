@@ -289,3 +289,9 @@ footer .copy{margin-top:22px;font-size:13px;opacity:.85}
 .sform .btn{font:600 16px Montserrat,system-ui,sans-serif;cursor:pointer}
 
 .paynote{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:8px}
+
+/* Pinterest idea strip */
+.pin-strip{padding:36px 0 24px}
+.pin-strip .kicker{text-align:center}
+.pin-scroll{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x mandatory}
+.pin-scroll img{flex:0 0 170px;width:170px;height:auto;border-radius:10px;scroll-snap-align:start;box-shadow:0 4px 12px rgba(0,0,0,.08)}
