@@ -296,3 +296,10 @@ footer .copy{margin-top:22px;font-size:13px;opacity:.85}
 .pin-strip .kicker{text-align:center}
 .pin-scroll{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x mandatory}
 .pin-scroll img{flex:0 0 170px;width:170px;height:auto;border-radius:10px;scroll-snap-align:start;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+
+/* screenshots above the prices */
+.peek{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 0 20px;padding-bottom:8px}
+.peek img{height:240px;width:auto;max-width:none;flex:none;scroll-snap-align:start;border:1px solid var(--line);border-radius:12px}
+.peek img:first-child{margin-left:auto}.peek img:last-child{margin-right:auto}
+@media(max-width:700px){.peek img{height:195px}}
+.get .small{margin:14px 0 0}
