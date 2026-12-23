@@ -176,6 +176,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:560px){.timeline section{grid-template-columns:minmax(0,1fr);gap:4px}}
 .small{font-size:13.5px;color:var(--soft)}
 
+@media(max-width:480px){.t4 table{font-size:14px}.t4 th,.t4 td{padding:8px 4px}}
 /* budget calc */
 .calc{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px;margin:20px 0}
 .calc .pick{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
